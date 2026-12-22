@@ -1,11 +1,45 @@
-# Fondamentaux Python — CIT Module 1
+# CIT Python Fondamentaux
 
-Mes notebooks du module 1 de la Formation Intensive en IA (1000 TechLeaders).
+## Présentation
 
-## Contenu
-- `chapitre1_bases.ipynb` — variables, conditions, boucles
-- `chapitre2_structures.ipynb` — fonctions, listes, dictionnaires
-- `chapitre3_poo_fichiers.ipynb` — classes, modules, CSV
+Ce dépôt regroupe mes exercices notés réalisés dans le cadre du module **CIT Python Fondamentaux**.
 
-## Environnement
-Google Colab (Python 3) — aucun prérequis local.
+Il constitue un espace de documentation et de présentation de mes travaux pratiques, avec une attention particulière portée à la logique de programmation, à la résolution de problèmes et aux bonnes pratiques de développement en Python.
+
+## Organisation du dépôt
+
+Les exercices sont regroupés dans le dossier `exercices-notes/`.
+
+```text
+cit-python-fondamentaux/
+├── README.md
+└── exercices-notes/
+    ├── nom-de-excercice-01.ipynb
+    ├── nom-de-excercice-02.ipynb
+    └── nom-de-excercice-03.ipynb
+```
+
+## Environnement technique
+
+- **Langage :** Python 3
+- **Environnement de développement :** Google Colab
+- **Format des fichiers :** Jupyter Notebook (`.ipynb`)
+- **Gestion de versions :** Git et GitHub
+
+## Exécution des exercices
+
+Les notebooks peuvent être consultés directement depuis GitHub ou ouverts dans Google Colab pour exécuter les cellules de code.
+
+Il est recommandé d'exécuter les cellules dans leur ordre d'apparition afin de garantir le bon fonctionnement des exercices.
+
+## Objectifs pédagogiques
+
+- Consolider les fondamentaux du langage Python.
+- Développer la logique algorithmique.
+- Résoudre des problèmes à travers des exercices pratiques.
+- Adopter des conventions de nommage et des pratiques de code lisible.
+- Se familiariser avec la gestion de versions à l'aide de Git et GitHub.
+
+## Auteur
+
+Travaux réalisés dans le cadre du module **CIT Python Fondamentaux**.
