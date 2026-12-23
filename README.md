@@ -16,8 +16,20 @@ cit-python-fondamentaux/
 └── exercices-notes/
     ├── nom-de-excercice-01.ipynb
     ├── nom-de-excercice-02.ipynb
-    └── nom-de-excercice-03.ipynb
+    └── nom-de-exercice-03.ipynb
 ```
+
+## Contenu du repository
+
+Les exercices notés sont regroupés dans le dossier `exercices-notes/`.
+
+| Exercice | Fichier |
+|---|---|
+| 01 - Calculatrice des frais Mobile Money | `calculatrice-frais-mobile-money-01.ipynb` |
+| 02 - Analyse des ventes de la boutique Madina | `analyser-ventes-boutique-madina-02.ipynb` |
+| 03 - Registre de la coopérative agricole | `registre-cooperative-agricole-03.ipynb` |
+
+Chaque notebook présente un travail pratique réalisé dans le cadre du module CIT Python Fondamentaux.
 
 ## Environnement technique
 
