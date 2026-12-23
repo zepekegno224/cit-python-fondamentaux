@@ -43,3 +43,16 @@ Il est recommandé d'exécuter les cellules dans leur ordre d'apparition afin de
 ## Auteur
 
 Travaux réalisés dans le cadre du module **CIT Python Fondamentaux**.
+
+
+## Méthodologie de travail
+
+Les exercices sont réalisés selon une démarche progressive :
+
+1. Analyse de l'énoncé et identification du problème.
+2. Élaboration d'une approche de résolution.
+3. Implémentation de la solution en Python.
+4. Exécution et vérification des résultats.
+5. Amélioration de la lisibilité et de la qualité du code.
+
+Cette démarche permet de renforcer les compétences en programmation et d'adopter de bonnes pratiques de développement.
