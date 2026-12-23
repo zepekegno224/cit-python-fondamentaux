@@ -8,18 +8,18 @@ Il constitue un espace de documentation et de présentation de mes travaux prati
 
 ## Organisation du dépôt
 
-Les exercices sont regroupés dans le dossier `exercices-notes/`.
+Les exercices notés sont regroupés dans le dossier `exercices-notes/`.
 
 ```text
 cit-python-fondamentaux/
 ├── README.md
 └── exercices-notes/
-    ├── nom-de-excercice-01.ipynb
-    ├── nom-de-excercice-02.ipynb
-    └── nom-de-exercice-03.ipynb
+    ├── calculatrice-frais-mobile-money-01.ipynb
+    ├── analyser-ventes-boutique-madina-02.ipynb
+    └── registre-cooperative-agricole-03.ipynb
 ```
 
-## Contenu du repository
+## Contenu des exercices
 
 Les exercices notés sont regroupés dans le dossier `exercices-notes/`.
 
